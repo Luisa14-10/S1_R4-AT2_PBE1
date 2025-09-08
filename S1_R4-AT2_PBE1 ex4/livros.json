@@ -1,0 +1,32 @@
+[
+    {
+        "id":1,
+        "titulo": "Lua Nova",
+        "autor":"Stephenie Meyer",
+        "ano":2006
+    },
+    {
+        "id":2,
+        "titulo": "Lolita",
+        "autor":"Vladimir Nabokov",
+        "ano":1955
+    },
+    {
+        "id":3,
+        "titulo": "Memórias do subsolo",
+        "autor":"Fiódor Dostoiévski",
+        "ano":1864
+    },
+    {
+        "id":4,
+        "titulo":"A Hora da Estrela",
+        "autor":"Clarice Lispector",
+        "ano":1977
+    },
+    {
+        "id":5,
+        "titulo": "Orgulho e Preconceito",
+        "autor":"Jane Austen",
+        "ano":1813
+    }
+]

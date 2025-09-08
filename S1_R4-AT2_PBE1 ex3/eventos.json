@@ -1,0 +1,27 @@
+[
+    {
+        "id":1,
+        "nome": "Aniversário da Giovanna",
+        "data":"16-11-2025"
+    },
+    {
+        "id":2,
+        "nome": "Casa do Pequi",
+        "data":"12-09-2025"
+    },
+    {
+        "id":3,
+        "nome": "Velório Nicolas Almeida",
+        "data":"01-09-2025"
+    },
+    {
+        "id":4,
+        "nome":"Met Gala",
+        "data":"24-10-2025"
+    },
+    {
+        "id":5,
+        "nome": "Feira Villa-Flora",
+        "data":"05-09-2025"
+    }
+]

@@ -1,0 +1,27 @@
+[
+    {
+        "id":1,
+        "nome": "Giovanna Vitória",
+        "email":"giovaninhalinda@gmail.com"
+    },
+    {
+        "id":2,
+        "nome": "Pequi",
+        "email":"pequizinhomaluquinho@gmail.com"
+    },
+    {
+        "id":3,
+        "nome": "Nicolas Batata",
+        "email":"batatinha@gmail.com"
+    },
+    {
+        "id":4,
+        "nome":"João Guedes",
+        "email":"fantasmo768@gmail.com"
+    },
+    {
+        "id":5,
+        "nome": "Ramom Vinycius",
+        "email":"SRblackzinho@gmail.com"
+    }
+]
